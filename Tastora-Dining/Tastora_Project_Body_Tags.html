@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <title>Document</title> 
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        header{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            background-color: #08070B;
+            padding: 30px;
+            color: white;
+            border-bottom: 5px solid #B99AE8;
+            align-items: center;
+        }
+        .logo{
+            font-size: 30px;
+        }
+        .bi-stars{
+            color: gold;
+        }
+        nav{
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+        }
+        .btn-reserve{
+            background-color: #D6B45D;
+            color: black;
+            font-weight: bold;
+            padding: 15px;
+        }
+        .section1{
+            display: flex;
+            flex-direction: column;
+            justify-items: center;
+            align-items: center;
+            padding: 30px;
+            background-color: #1e152a;
+            color: white;
+            letter-spacing: 2px;
+        }
+        .section1 span{
+            color: #D6B45D;
+        }
+        .section1 h1{
+            font-size: 50px;
+            font-weight: 100;
+            margin-bottom: 3px;
+            line-height: 1.2;
+        }
+        .section1 p{
+            color: #C9BED5;
+            padding-top: 20px;
+            padding-bottom: 15px;
+        }
+        .section2 {
+            display: flex;
+            flex-direction: row;
+            gap :50px;
+            justify-content: space-between;
+            padding: 100px;
+            background-color: #17121E;
+            color: white;
+        }
+
+        .right-para article{
+            color: #C9BED5;
+            line-height: 1.7;
+            font-weight: bold;
+        }
+        .right-para h2{
+            letter-spacing: 5px;
+            line-height: 1.4;
+            font-weight: 100;
+        }
+        .right-para p{
+            color: #C9BED5;
+            line-height: 1.4;
+            letter-spacing: 2px;
+        }
+        .btn-discover{
+          
+            border:1px solid #D6B45D;
+            /* margin: 0; */
+            padding: 10px;
+            color: #D6B45D;
+            background-color: #17121E;
+        }
+        .left-para{
+            background-color: #21172E;
+            border: 1px solid #D6B45D;
+            padding: 30px;
+            width: 400px;
+        }
+        .leftbox{
+             display: flex;
+            flex-direction: column;
+            align-items: center
+        }
+        .leftbox .heading{
+            color: #D6B45D;
+            font-size: 30px;
+            padding: 20px;
+        }
+        .left-para p{
+            color: #B99AE8;
+            font-size: 13px;
+        }
+        .line{
+            display: block;
+            width: 100px;
+            margin-bottom: 20px;
+            border-bottom:4px solid #D6B45D;
+          
+        }
+        .msg{
+            font-size: 20px;
+
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="bi bi-stars"></span>
+            <span>TASTORA.</span>
+        </div>
+        <nav>
+            <span>Home</span>
+            <span>About</span>
+            <span>Our Menu</span>
+            <span>Specials</span>
+            <span>Contact</span>
+        </nav>
+        <div class="btn-reserve">
+            <span>RESERVE A TABLE</span>
+        </div>
+    </header>
+    <!-- Main Content -->
+
+    <main>
+        <section class="section1">
+            <span>WELCOME TO TASTORA</span>
+            <h1>EXPERIENCE THE </br>ART OF FINE DINING</h1>
+            <p>Discover extraordinary flavors, elegant dining and unforgettable moments crafted with passion.</p>
+            <div class="btn-reserve">EXPLORE OUR MENU</div>
+            <p>A PERFECT BLEND OF TASTE & ELEGANCE</p>
+        </section>
+
+        <section class="section2">
+            <div class="right-para">
+                <article>our story</article>
+                <h2>MORE THAN JUST<br>A RESTAURANT</h2>
+                <p>TASTORA is a destination for people who appreciate exceptional food and beautiful dining experiences. <br></p>
+                <p>Our passion for quality ingredients, creative cooking and warm hospitality makes every visit memorable.</p>
+                <button class="btn-discover">DISCOVER MORE</button>
+            </div>
+            <div class="left-para">
+                <div class="leftbox" >
+                    <span class="heading">EST. 2020</span>
+                    <p>CRAFTED WITH PASSION</p>   
+                    <span class="line"></span>
+                    <span class="msg">EXCELLENCE <br>IN EVERY BITE</span>
+                </div>
+            </div>
+            
+        </section>
+    </main>
+    
+</body>
+</html>
