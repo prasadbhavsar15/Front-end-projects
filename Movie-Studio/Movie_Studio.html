@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumaro-Studio</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(24, 24, 24);
+        }
+        header{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 18px;
+            color: white;
+            font-weight: bold;
+            font-size: 36px;
+            background-color: red;
+        }
+        .header-msg{
+            font-size: 15px;
+            font-weight: lighter;
+        }
+        nav{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            color: white;
+            background-color: rgb(150, 2, 2);
+            padding: 17px;
+        }
+        main{
+            display: flex;
+            flex-direction: row;
+            justify-content:space-around;
+            padding: 50px;
+        }
+        .cards{
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            color: white;
+            background-color: rgb(51, 49, 49);
+            border-radius: 10px;
+            width: 400px;
+            height: 500px;
+        }
+        .cards p::first-letter{
+            color: red;
+            font-size: 30px;
+            font-weight: bold;
+
+        }
+        .cards p {
+            padding-right: 10px;
+            padding-left: 10px;
+            letter-spacing: 2px;
+        }
+        
+        img{
+            padding: 30px;
+            border-radius: 40px;
+        }
+        
+        .Trending-Movies{
+            background-color: rgb(51, 49, 49);
+        
+            margin: 30px;
+            padding: 30px;
+            color: white ;
+
+        }
+        aside{
+            background-color: white;
+            color: black;
+            padding: 15px;
+        }
+        footer{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: black;
+            color: aliceblue;           
+        }
+
+        footer h1{
+            padding: 10px;
+            margin: 0px;
+        }
+        footer p{
+            margin: 0px;
+            line-height: 2;
+        }
+    </style>
+</head>
+<body>
+    <header ><span>Lumora Studios</span><span class="header-msg">Watch Unlimited Movies Anytime</span></header>
+    <nav><span>Home</span> <span>Movie</span> <span>Series</span> <span>Contact</span></nav>
+
+    <main>
+        <section class="cards">
+            <h2>Avengers: Endgame</h2>
+            <img  src="../public/images/avangers-endgame.jpg" alt="img not found..">
+            <p>Earth's Mightiest Heroes unite for the final battle to save the universe.</p>
+            <p class="stars">⭐⭐⭐⭐⭐</p>
+        </section>
+        <section class="cards">
+            <h2>Avengers: Endgame</h2>
+            <img   src="../public/images/avangers-endgame.jpg" alt="img not found..">
+            <p>Earth's Mightiest Heroes unite for the final battle to save the universe.</p>
+            <p class="stars">⭐⭐⭐⭐⭐</p>
+        </section>
+    </main>
+    <section class="Trending-Movies">
+        <h2>Trending Movies</h2>
+        <ul >
+            <li>Avengers</li>
+            <li>Interstellar</li>
+            <li>Batman</li>
+            <li>Spider-Man</li>
+        </ul>
+        <aside>"Movies touch our hearts and inspire our imagination."</aside>
+    </section>
+
+    <footer>
+        <h1>Lumora Studios</h1>
+        <p>🎬 Entertainment • Adventure • Action 🍿</p>
+        <p>© 2026 Lumora-Studios. All Rights Reserved.</p>
+    </footer>
+
+    
+</body>
+</html>
