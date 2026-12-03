@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form-Example</title>
+
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #e6f0ff;
+        }
+        section{
+            margin: auto;
+            margin-top: 20px;
+            width:fit-content;
+            padding: 40px 40px 40px 10px;
+            box-shadow: 1px 1px 9px 1px black ;
+            background-color: white;
+            border-radius: 10px;
+        }
+        .header{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.5;
+        }
+        h1{
+            all: unset;
+            font-size: 35px;
+            font-weight: bold;
+            color: rgb(98, 133, 250);
+        }
+        p{
+            all: unset;
+            font-size: 15px;
+            font-weight: bold;
+            color: rgb(143, 143, 143);
+        }
+        dl{
+            display: flex;
+            flex-direction: column;
+            align-items: baseline;
+        }
+        dt{
+            font-weight: bold;
+            margin: 5px 0px 5px 0px;
+            font-size: 16px;
+        }
+        input{
+            border: 1px solid gray;
+            border-radius: 5px;
+            padding: 10px;
+            width: 350px;
+        }
+        button{
+            color: #e6f0ff;
+            background-color: rgb(128, 128, 249);
+            margin-top: 20px;
+            padding: 17px;
+            width: 370px;
+            border: unset;
+            font-size: 17px;
+            border-radius: 5px;
+        }
+        button:hover{
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <div class="header">
+            <h1>TECHSTORE</h1>
+            <p>Vendor Registration Portal</p>
+        </div>
+    <form action="">
+        <dl>
+            <dt>Vendor Name</dt>
+            <dd><input type="text" name="name" placeholder="Enter Vendor Name"></dd>
+            <dt>Password</dt>
+            <dd><input type="password" name="password" placeholder="Enter Vendor Password"></dd>
+            <dt>Business Email</dt>
+            <dd><input type="email" name="email" placeholder="Vendor1234@gmail.com"></dd>
+            <dt>Company Website</dt>
+            <dd><input type="url" name="url" placeholder="https://example.com"></dd>
+            <dt>Search Product</dt>
+            <dd><input type="text" list="topics" name="product" placeholder="Search Product">
+            <datalist id="topics">
+                <option >Mobile</option>
+                <option >Laptop</option>
+                <option >Gamming</option>
+                <option >Headphone</option>
+                <option >Accessories</option>
+            </datalist></dd>
+            <dt>Quantity</dt>
+            <dd><input type="text" name="qty" placeholder="Quantity" value="1"></dd>
+             <dt>Vendor ID</dt>
+            <dd><input type="text" name="v-id"  placeholder="Enter Vendor Name" value="TV1024" readonly></dd>
+             <dt>GST Number</dt>
+            <dd><input type="text" name="gst-no" placeholder="Enter Vendor Name" value="29ABCDE1234F1Z5" disabled></dd>
+
+            <button type="submit">Register Vendor</button>
+        </dl>
+    </form>
+    </section>
+</body>
+</html>
