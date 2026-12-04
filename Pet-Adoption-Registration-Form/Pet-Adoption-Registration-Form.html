@@ -32,19 +32,24 @@
               />
             </dd>
             <dt>Create Password</dt>
-            <dd><input type="password" /></dd>
+            <dd><input type="password" name="password" id="password"  placeholder="Create a password" pattern="^[A-Z][a-z]{3-14}$" /></dd>
             <dt>Email Address</dt>
-            <dd><input type="email" name="" id="" /></dd>
+            <dd><input type="email" name="email" id="email" placeholder="Enter your email" /></dd>
             <dt>Instagram Profile</dt>
-            <dd><input type="url" /></dd>
+            <dd><input type="url" name="url" id="url" placeholder="https://www.instagram.com/yourprofile" /></dd>
             <dt>Preferred Pet</dt>
-            <dd><input type="text" name="" id="" /></dd>
+            <dd><input type="text" name="pf" id="pf"  list="pets" placeholder="Enter your preferred pet" /></dd>
+            <datalist id="pets">
+                <option >Dog</option>
+                <option >Cat</option>
+                <option >Rabbit</option>
+            </datalist>
             <dt>Home Size (Sq.ft)</dt>
-            <dd><input type="text" /></dd>
+            <dd><input type="text" name="homesize" id="homesize" value="800" /></dd>
             <dt>Application ID</dt>
-            <dd><input type="text" name="" id="" /></dd>
+            <dd><input type="text" name="ap-id" id="ap-id" value="ADP2026" readonly /></dd>
             <dt>Application Status</dt>
-            <dd><input type="text" value="Pending Verification" disabled /></dd>
+            <dd><input type="text" id="ap-status" value="Pending Verification" disabled /></dd>
             <button type="submit">🐾 Adopt Now</button>
           </dl>
         </form>
