@@ -28,8 +28,3 @@ frontend-practice/
 - Build real-world projects.
 - Track my learning journey using Git and GitHub.
 
-## 👨‍💻 Author
-
-Prasad Bhavsar
-
-GitHub: https://github.com/prasadbhavsar15
