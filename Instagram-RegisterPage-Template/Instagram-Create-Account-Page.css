@@ -1,0 +1,121 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #202020;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 300px;
+    height: 100vh;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    padding: 20px;
+    /* border: 1px solid #ffffff; */
+}
+.left-icon{
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: rgb(255, 255, 255);
+}
+.meta{
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+.get-started{
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 10px;
+    line-height: 2;
+}
+.heading{
+    font-size: 15px;
+    padding-bottom:20px;
+}
+.form-field{
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 15px;
+}
+input{
+    width: 90%;
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 1px solid #505050;
+    border-radius: 10px;
+    background-color: #202020;
+    color: #ffffff; 
+}
+.notification{
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+.conditions{
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+.submit{
+    padding: 15px;
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-size: 15px;
+    background-color: rgb(50, 50, 209);
+    border: none;
+    border-radius: 20px;
+}
+.login{
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: #505050;
+    color: #202020;
+    font-size: 15px;
+    border: none;
+    border-radius: 20px;
+}
+
+footer{
+    
+    margin-top: 250px;
+    color: #505050;
+    text-align: center;
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-size: 12px;
+    gap: 10px;
+}
+li{
+    list-style: none;
+
+}
+button:hover{
+    cursor: pointer;
+}
+input:hover{
+    border: 1px solid #ffffff;  
+}
+a{
+    text-decoration: none;
+    color: rgb(50, 50, 209);
+    font-weight: bold;
+}
+li a{
+    text-decoration: none;
+    color: #505050;
+    font-weight: bold;
+}
+li a:hover{
+    text-decoration: underline;
+}
