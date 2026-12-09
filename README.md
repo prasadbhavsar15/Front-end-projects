@@ -1,18 +1,18 @@
-# Frontend Development Practice 🚀
+ Frontend Development Practice 🚀
 
 Welcome to my Frontend Development Practice repository!
 
 I am learning frontend development and uploading my daily practice code to improve my web development skills.
 
-## 🛠️ Technologies
+ 🛠️ Technologies
 
 - HTML5
 - CSS3
 - JavaScript
 
-## 📂 Repository Structure
+ 📂 Repository Structure
 
-``` text
+text
 frontend-practice/
 ├── HTML/
 ├── CSS/
@@ -21,7 +21,7 @@ frontend-practice/
 └── README.md
 ```
 
-## 🎯 Goal
+🎯 Goal
 
 - Improve frontend development skills.
 - Practice coding every day.
