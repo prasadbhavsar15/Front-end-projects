@@ -16,7 +16,7 @@ A collection of static UI and form exercises built while practicing front-end de
 
 HTML, CSS, JavaScript, and Bootstrap (depending on the individual project).
 
-## Run locally
+## Run Locally
 
 Clone the repository and open a project's `.html` file in a browser. If a page uses local assets, keep its project folder structure intact. No shared build system is configured for the collection.
 
